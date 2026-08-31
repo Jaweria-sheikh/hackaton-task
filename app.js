@@ -18,15 +18,16 @@ import {
 } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
 
 // Firebase Config
-const firebaseConfig = {
-  apiKey: "AIzaSyCiCIf7inSFB-ViNaCLTe98s4d0HiTN5kM",
-  authDomain: "hackathon-project-65fdc.firebaseapp.com",
-  projectId: "hackathon-project-65fdc",
-  storageBucket: "hackathon-project-65fdc.firebasestorage.app",
-  messagingSenderId: "459254427771",
-  appId: "1:459254427771:web:62087ffef319d9528972de",
-  measurementId: "G-1NRJZKFQ6P"
-};
+  const firebaseConfig = {
+    apiKey: "AIzaSyC7TrAl2zeU7PLFFUOUhJCFG4Vm4v1027Q",
+    authDomain: "hackaton-project-d9984.firebaseapp.com",
+    databaseURL: "https://hackaton-project-d9984-default-rtdb.firebaseio.com",
+    projectId: "hackaton-project-d9984",
+    storageBucket: "hackaton-project-d9984.firebasestorage.app",
+    messagingSenderId: "175276712571",
+    appId: "1:175276712571:web:edf66c6ff8504a3359f8de",
+    measurementId: "G-E67GF8EZC8"
+  };
 
 // Initialize Firebase App, Auth & Realtime Database
 const app = initializeApp(firebaseConfig);
